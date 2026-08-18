@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f076e03c-2667-443d-b3dc-a93c06a7aeb0" name="Changes" comment="Start project">
+      <change beforePath="$PROJECT_DIR$/out/production/PPP Lab2/Questao1/Apple.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/PPP Lab2/Questao1/Celular.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/PPP Lab2/Questao1/FabricanteCelular.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/PPP Lab2/Questao1/Galaxy20.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/PPP Lab2/Questao1/Galaxy8.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/PPP Lab2/Questao1/IPhoneS.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/PPP Lab2/Questao1/IPhoneX.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/PPP Lab2/Questao1/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/PPP Lab2/Questao1/Samsung.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/PPP Lab2/Questao2/City.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/PPP Lab2/Questao2/Civic.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/PPP Lab2/Questao2/Corolla.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/PPP Lab2/Questao2/Etios.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/PPP Lab2/Questao2/Fit.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/PPP Lab2/Questao2/Hilux.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/PPP Lab2/Questao2/Honda.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/PPP Lab2/Questao2/IVehicle.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/PPP Lab2/Questao2/IVehicleMaker.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/PPP Lab2/Questao2/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/PPP Lab2/Questao2/Toyota.class" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CoverageOptionsProvider">
+    <option name="myAddOrReplace" value="2" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Record" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <branch-grouping />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "MateusViegasCode"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/MateusViegasCode/PPP---Lab2",
+    "accountId": "502f2441-b6aa-45c5-ae1e-f13edad91b40"
+  }
+}]]></component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3
+}]]></component>
+  <component name="ProjectId" id="3E01DKSvJKBittMh0dyA9V4Tko4" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Coverage",
+    "Application.Questao2.Main.executor": "Coverage",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/mateus/Projetos/PPP Lab2"
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.Questao2.Main">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Questao1.Main" />
+      <module name="PPP Lab2" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Questao1.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Questao2.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Questao2.Main" />
+      <module name="PPP Lab2" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Questao2.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Questao2.Main" />
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f076e03c-2667-443d-b3dc-a93c06a7aeb0" name="Changes" comment="" />
+      <created>1779300554989</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1779300554989</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Start project">
+      <option name="closed" value="true" />
+      <created>1780253893048</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1780253893048</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Start project">
+      <option name="closed" value="true" />
+      <created>1780253986746</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1780253986746</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Start project">
+      <option name="closed" value="true" />
+      <created>1780254049051</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1780254049051</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="master" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Start project" />
+    <option name="LAST_COMMIT_MESSAGE" value="Start project" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/PPP_Lab2$Main.ic" NAME="Main Coverage Results" MODIFIED="1780253546043" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>Questao1.*</FILTER>
+    </SUITE>
+    <SUITE FILE_PATH="coverage/PPP_Lab2$Questao2_Main.ic" NAME="Questao2.Main Coverage Results" MODIFIED="1780253631677" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>Questao2.*</FILTER>
+    </SUITE>
+  </component>
+</project>
